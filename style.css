@@ -1,0 +1,142 @@
+:root {
+    --primary: #2d3436;
+    --accent: #0984e3;
+    --text: #636e72;
+    --bg: #f5f6fa;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--primary);
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Sidebar Estilo */
+.sidebar {
+    width: 30%;
+    background-color: var(--primary);
+    color: white;
+    padding: 40px 20px;
+}
+
+.sidebar h3 {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 5px;
+    font-size: 1.1rem;
+    margin-top: 30px;
+}
+
+/* Contenido Principal */
+.main-content {
+    width: 70%;
+    padding: 40px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: var(--primary);
+}
+
+.tagline {
+    color: var(--accent);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+
+.item h4 {
+    margin: 0;
+    color: var(--primary);
+}
+
+.company {
+    font-style: italic;
+    color: var(--accent);
+    font-size: 0.9rem;
+}
+
+/* Imagen de Perfil */
+.profile-img {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, var(--accent) 0%, #00b894 100%);
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.icon {
+    width: 120px;
+    height: 120px;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 8px;
+    object-fit: cover;
+    transform: rotate(0deg);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Botones de Contacto */
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.btn {
+    display: block;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-email {
+    background-color: var(--accent);
+    color: white;
+}
+
+.btn-email:hover {
+    background-color: #0670c4;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(9, 132, 227, 0.3);
+}
+
+.btn-whatsapp {
+    background-color: #25d366;
+    color: white;
+}
+
+.btn-whatsapp:hover {
+    background-color: #20ba5a;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar, .main-content {
+        width: 100%;
+    }
+}
